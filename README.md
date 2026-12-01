@@ -4,6 +4,7 @@
 
 You are H₂, drifting in the Quantum Void. Collect molecules, perform chemical and nuclear reactions and fight your way past antimatter, dark matter and crystals.
 
+```
 ======================================================================
 📍 Energy Well
 ======================================================================
@@ -23,6 +24,7 @@ You are H₂, drifting in the Quantum Void. Collect molecules, perform chemical 
 👁️  You observe: ⚡ energy (4)
 
 ➤
+```
 
 ### Requirements
 
